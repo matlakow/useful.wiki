@@ -4,7 +4,7 @@ Welcome to the useful tools and scripts wiki!
 
 ***
 
-The Ultimate Windows Utility
+**The Ultimate Windows Utility**
 One Command - Download and Usage
 From an Elevated (Run as Administrator) PowerShell prompt
 iwr -useb https://christitus.com/win | iex
